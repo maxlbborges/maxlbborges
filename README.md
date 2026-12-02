@@ -1,20 +1,20 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:D97757,100:C15F3C&height=140&section=header" width="100%" alt=""/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:D23F31,100:9E2A2B&height=140&section=header" width="100%" alt=""/>
 </p>
 
 <h1 align="center">Hi, I'm Max Leandro (Lê) 👋</h1>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=D97757&center=true&vCenter=true&width=600&lines=Senior+QA+Automation+Engineer;Cypress+%7C+Playwright+%7C+Selenium+%7C+Appium;Quality+for+84%2C000%2B+ERP+users;Open+to+remote+international+roles" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=D23F31&center=true&vCenter=true&width=600&lines=Senior+QA+Automation+Engineer;Cypress+%7C+Playwright+%7C+Selenium+%7C+Appium;Quality+for+84%2C000%2B+ERP+users;Open+to+remote+international+roles" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/max-leandro-barbosa-borges-865a12187/"><img src="https://img.shields.io/badge/LinkedIn-C15F3C?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:maxleandrobborges@gmail.com"><img src="https://img.shields.io/badge/Email-D97757?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/Goi%C3%A2nia,_Brazil-141413?style=for-the-badge&logo=googlemaps&logoColor=D97757" alt="Location"/>
-  <img src="https://komarev.com/ghpvc/?username=maxlbborges&style=for-the-badge&color=C15F3C&label=Profile+views" alt="Profile views"/>
+  <a href="https://www.linkedin.com/in/max-leandro-barbosa-borges-865a12187/"><img src="https://img.shields.io/badge/LinkedIn-9E2A2B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:maxleandrobborges@gmail.com"><img src="https://img.shields.io/badge/Email-D23F31?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Goi%C3%A2nia,_Brazil-141413?style=for-the-badge&logo=googlemaps&logoColor=D23F31" alt="Location"/>
+  <img src="https://komarev.com/ghpvc/?username=maxlbborges&style=for-the-badge&color=9E2A2B&label=Profile+views" alt="Profile views"/>
 </p>
 
 ---
@@ -40,27 +40,27 @@ I build and maintain automation frameworks in **TypeScript/JavaScript**, coverin
 
 **Test automation**
 
-![Cypress](https://img.shields.io/badge/Cypress-C15F3C?style=flat-square&logo=cypress&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-C15F3C?style=flat-square&logo=playwright&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-C15F3C?style=flat-square&logo=selenium&logoColor=white)
-![Appium](https://img.shields.io/badge/Appium-C15F3C?style=flat-square&logo=appium&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-C15F3C?style=flat-square&logo=postman&logoColor=white)
-![ReportPortal](https://img.shields.io/badge/ReportPortal-C15F3C?style=flat-square&logoColor=white)
+![Cypress](https://img.shields.io/badge/Cypress-9E2A2B?style=flat-square&logo=cypress&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-9E2A2B?style=flat-square&logo=playwright&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-9E2A2B?style=flat-square&logo=selenium&logoColor=white)
+![Appium](https://img.shields.io/badge/Appium-9E2A2B?style=flat-square&logo=appium&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-9E2A2B?style=flat-square&logo=postman&logoColor=white)
+![ReportPortal](https://img.shields.io/badge/ReportPortal-9E2A2B?style=flat-square&logoColor=white)
 
 **Languages & data**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-D97757?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-D97757?style=flat-square&logo=javascript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-D97757?style=flat-square&logo=python&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-D97757?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-D23F31?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-D23F31?style=flat-square&logo=javascript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-D23F31?style=flat-square&logo=python&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-D23F31?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 
 **CI/CD & DevOps**
 
-![Jenkins](https://img.shields.io/badge/Jenkins-141413?style=flat-square&logo=jenkins&logoColor=D97757)
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-141413?style=flat-square&logo=azuredevops&logoColor=D97757)
-![GitLab CI](https://img.shields.io/badge/GitLab_CI-141413?style=flat-square&logo=gitlab&logoColor=D97757)
-![Docker](https://img.shields.io/badge/Docker-141413?style=flat-square&logo=docker&logoColor=D97757)
-![Linux](https://img.shields.io/badge/Linux-141413?style=flat-square&logo=linux&logoColor=D97757)
+![Jenkins](https://img.shields.io/badge/Jenkins-141413?style=flat-square&logo=jenkins&logoColor=D23F31)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-141413?style=flat-square&logo=azuredevops&logoColor=D23F31)
+![GitLab CI](https://img.shields.io/badge/GitLab_CI-141413?style=flat-square&logo=gitlab&logoColor=D23F31)
+![Docker](https://img.shields.io/badge/Docker-141413?style=flat-square&logo=docker&logoColor=D23F31)
+![Linux](https://img.shields.io/badge/Linux-141413?style=flat-square&logo=linux&logoColor=D23F31)
 
 **Workflow**
 
@@ -103,5 +103,5 @@ A computer-vision pipeline that takes **top-down RPG map images** and generates 
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C15F3C,100:D97757&height=100&section=footer" width="100%" alt=""/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9E2A2B,100:D23F31&height=100&section=footer" width="100%" alt=""/>
 </p>
