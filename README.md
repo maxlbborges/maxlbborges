@@ -1,16 +1,20 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:D97757,100:C15F3C&height=140&section=header" width="100%" alt=""/>
+</p>
+
 <h1 align="center">Hi, I'm Max Leandro (Lê) 👋</h1>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2EA043&center=true&vCenter=true&width=600&lines=Senior+QA+Automation+Engineer;Cypress+%7C+Playwright+%7C+Selenium+%7C+Appium;Quality+for+84%2C000%2B+ERP+users;Open+to+remote+international+roles" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=D97757&center=true&vCenter=true&width=600&lines=Senior+QA+Automation+Engineer;Cypress+%7C+Playwright+%7C+Selenium+%7C+Appium;Quality+for+84%2C000%2B+ERP+users;Open+to+remote+international+roles" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/max-leandro-barbosa-borges-865a12187/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:maxleandrobborges@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/Goi%C3%A2nia,_Brazil-009C3B?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
-  <img src="https://komarev.com/ghpvc/?username=maxlbborges&style=for-the-badge&color=2ea043&label=Profile+views" alt="Profile views"/>
+  <a href="https://www.linkedin.com/in/max-leandro-barbosa-borges-865a12187/"><img src="https://img.shields.io/badge/LinkedIn-C15F3C?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:maxleandrobborges@gmail.com"><img src="https://img.shields.io/badge/Email-D97757?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Goi%C3%A2nia,_Brazil-141413?style=for-the-badge&logo=googlemaps&logoColor=D97757" alt="Location"/>
+  <img src="https://komarev.com/ghpvc/?username=maxlbborges&style=for-the-badge&color=C15F3C&label=Profile+views" alt="Profile views"/>
 </p>
 
 ---
@@ -36,33 +40,33 @@ I build and maintain automation frameworks in **TypeScript/JavaScript**, coverin
 
 **Test automation**
 
-![Cypress](https://img.shields.io/badge/Cypress-17202C?style=flat-square&logo=cypress&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
-![Appium](https://img.shields.io/badge/Appium-662CB8?style=flat-square&logo=appium&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![ReportPortal](https://img.shields.io/badge/ReportPortal-3F51B5?style=flat-square&logoColor=white)
+![Cypress](https://img.shields.io/badge/Cypress-C15F3C?style=flat-square&logo=cypress&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-C15F3C?style=flat-square&logo=playwright&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-C15F3C?style=flat-square&logo=selenium&logoColor=white)
+![Appium](https://img.shields.io/badge/Appium-C15F3C?style=flat-square&logo=appium&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-C15F3C?style=flat-square&logo=postman&logoColor=white)
+![ReportPortal](https://img.shields.io/badge/ReportPortal-C15F3C?style=flat-square&logoColor=white)
 
 **Languages & data**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-D97757?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-D97757?style=flat-square&logo=javascript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-D97757?style=flat-square&logo=python&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-D97757?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 
 **CI/CD & DevOps**
 
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
-![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Jenkins](https://img.shields.io/badge/Jenkins-141413?style=flat-square&logo=jenkins&logoColor=D97757)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-141413?style=flat-square&logo=azuredevops&logoColor=D97757)
+![GitLab CI](https://img.shields.io/badge/GitLab_CI-141413?style=flat-square&logo=gitlab&logoColor=D97757)
+![Docker](https://img.shields.io/badge/Docker-141413?style=flat-square&logo=docker&logoColor=D97757)
+![Linux](https://img.shields.io/badge/Linux-141413?style=flat-square&logo=linux&logoColor=D97757)
 
 **Workflow**
 
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
-![Trello](https://img.shields.io/badge/Trello-0052CC?style=flat-square&logo=trello&logoColor=white)
-![Agile](https://img.shields.io/badge/Agile_/_Scrum-6DB33F?style=flat-square&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-B1ADA1?style=flat-square&logo=jira&logoColor=141413)
+![Trello](https://img.shields.io/badge/Trello-B1ADA1?style=flat-square&logo=trello&logoColor=141413)
+![Agile](https://img.shields.io/badge/Agile_/_Scrum-B1ADA1?style=flat-square&logoColor=141413)
 
 ---
 
@@ -96,4 +100,8 @@ A computer-vision pipeline that takes **top-down RPG map images** and generates 
 
 <p align="center">
   <i>"Quality is never an accident; it is always the result of intelligent effort."</i> — John Ruskin
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C15F3C,100:D97757&height=100&section=footer" width="100%" alt=""/>
 </p>
