@@ -83,18 +83,21 @@ I build and maintain automation frameworks in **TypeScript/JavaScript**, coverin
 
 ---
 
-## 🚀 Featured project
+## 🚀 What I'm building
 
-### 🗺️ Roll20 Map Wall Detector
-A computer-vision pipeline that takes **top-down RPG map images** and generates **wall/collision boundaries** for Roll20 Dynamic Lighting.
+### 🏨 [hotel-booking-qa](https://github.com/maxlbborges/hotel-booking-qa) · *in progress*
+A senior-level test automation framework, built in the open, against the **Restful Booker Platform**: a real hotel-booking app with a UI, a REST API and an admin panel.
 
-- **OpenCV** preprocessing + a **U-Net** segmentation model trained on synthetic maps
-- Exports detected walls as **Universal VTT** files ready to import into Roll20
-- Measured with IoU on synthetic data, with ongoing work on closing the sim-to-real gap on hand-painted maps
+- **Playwright + TypeScript** (strict) with separate **API** and **UI** projects
+- Roadmap: API tests with schema validation, UI tests seeded through the API, **GitHub Actions** CI with sharding and published HTML reports
+- Then: accessibility checks, visual regression and a load test
 
-`Python` · `OpenCV` · `PyTorch` · `U-Net` · `Computer Vision`
+`Playwright` · `TypeScript` · `REST API` · `CI/CD`
 
-<!-- 🔗 Add the repo link here once it's public, e.g. https://github.com/maxlbborges/roll20-wall-detector -->
+### 🎭 [qa-playground-playwright](https://github.com/maxlbborges/qa-playground-playwright)
+My sandbox for learning Playwright one experiment at a time against the UI Testing Playground: page objects, fixtures, dynamic-ID locators, cross-browser runs and traces on failure.
+
+`Playwright` · `TypeScript` · `Page Objects`
 
 ---
 
